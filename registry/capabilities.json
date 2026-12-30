@@ -1,6 +1,6 @@
 {
   "schema": "ce-net-capabilities@1",
-  "count": 18,
+  "count": 19,
   "capabilities": [
     {
       "slug": "market",
@@ -144,6 +144,14 @@
       "https_url": "https://graph.ce-net.com",
       "role": "Native Pure Blood WASM Graph Sub-Browser for live capabilities, devices & Trana peer files",
       "engine": "Pure Blood 0.0.26 WASM",
+      "license": "MIT"
+    },
+    {
+      "slug": "foreman-open",
+      "ce_uri": "ce://foreman-open",
+      "https_url": "https://github.com/ce-net/ce-foreman-open-blood",
+      "role": "Open-Source Personal Foreman starter cell (Pure Blood 0.0.26, MIT) \u2014 goals, milestones, anti-impersonation decision queue, 4 passkey locks & ce-scale worker dispatch",
+      "engine": "Pure Blood 0.0.26",
       "license": "MIT"
     }
   ]

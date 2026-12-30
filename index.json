@@ -8,8 +8,8 @@
   "canonical_market": "ce://market",
   "public_market_mirror": "https://market.ce-net.com",
   "counts": {
-    "public_github_repos": 100,
-    "core_capabilities": 18,
+    "public_github_repos": 101,
+    "core_capabilities": 19,
     "installable_groups": 7,
     "mcp_gateways": 4
   },

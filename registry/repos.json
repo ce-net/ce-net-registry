@@ -1,6 +1,6 @@
 {
   "schema": "ce-net-repos@1",
-  "count": 100,
+  "count": 101,
   "repos": [
     {
       "name": "approve-inbox",
@@ -88,6 +88,14 @@
       "description": "Open specification (FEDERATION-OPEN-HOSTING-1.0) for permissionless sovereign CE-Net community hosting and federation (MIT OR Apache-2.0)",
       "layer": "L0-Mesh-Protocol-And-Federation",
       "pushed_at": "2026-12-30T00:43:59Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-foreman-open-blood",
+      "url": "https://github.com/ce-net/ce-foreman-open-blood",
+      "description": "Open-Source Personal Foreman starter cell in Pure Blood 0.0.26 (MIT) \u2014 goal/milestone state machine, fail-closed anti-impersonation owner decision queue, 4 passkey locks at ce://approve, ce-scale worker dispatch, and 10-family egress secret scanner.",
+      "layer": "L2-Core-Pure-Blood-Engines",
+      "pushed_at": "2026-12-30T10:00:04Z",
       "license": "MIT"
     },
     {
