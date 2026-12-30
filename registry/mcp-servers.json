@@ -1,0 +1,44 @@
+{
+  "schema": "ce-net-mcp-registry@1",
+  "generated_at": "2026-12-30T01:35:48Z",
+  "license": "MIT",
+  "primary_protocol": "ce://",
+  "public_mcp_gateway": "https://ce-net.com/mcp",
+  "servers": [
+    {
+      "id": "ce-net-public-mcp",
+      "name": "CE-Net Universal MCP Gateway",
+      "endpoint": "https://ce-net.com/mcp",
+      "transport": "streamable-http",
+      "capabilities": [
+        "ce://market",
+        "ce://compute-market",
+        "ce://trana",
+        "ce://groups",
+        "ce://trust",
+        "ce://legal",
+        "ce://agent-mesh",
+        "ce://federate"
+      ]
+    },
+    {
+      "id": "ce-market-native",
+      "name": "CE-Net Universal Marketplace of Marketplaces",
+      "ce_uri": "ce://market",
+      "https_mirror": "https://market.ce-net.com",
+      "cli": "ce-market-cli"
+    },
+    {
+      "id": "ce-trana-native",
+      "name": "Trana Distributed Content, Peer-FS, Threads & Trust Engine",
+      "ce_uri": "ce://trana",
+      "https_mirror": "https://app.trana.app"
+    },
+    {
+      "id": "ce-compute-market",
+      "name": "Airbnb for Compute \u2014 Sandboxed WASM/GPU Marketplace",
+      "ce_uri": "ce://compute-market",
+      "https_mirror": "https://compute-market.ce-net.com"
+    }
+  ]
+}

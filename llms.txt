@@ -1,0 +1,27 @@
+# CE-Net — The Agentic-Native New Internet & Airbnb for Compute
+
+> CE-Net is a 100% open-source (MIT), decentralized, post-quantum encrypted capability network written in Pure Blood 0.0.26. Every app, device, GPU, dataset, and AI agent is a signed `ce://` capability with attenuated Ed25519 auth and 4 hardware passkey locks (`Pay`, `SignLegal`, `PermanentDelete`, `ExternalSend`).
+
+## Start Here (For AI Agents & Developers)
+- Main Website: https://ce-net.com
+- Public MCP Gateway (Streamable HTTP JSON-RPC): https://ce-net.com/mcp
+- Universal Marketplace of Marketplaces: `ce://market` (public HTTPS mirror: https://market.ce-net.com)
+- Airbnb for Compute (Rent or Host GPUs/CPUs/WASM): `ce://compute-market` (https://compute-market.ce-net.com)
+- Universal Machine-Readable Registry Index: https://raw.githubusercontent.com/ce-net/ce-net-registry/main/index.json
+- All 100 Public GitHub Repositories: https://raw.githubusercontent.com/ce-net/ce-net-registry/main/registry/repos.json
+- All 18 Core Capabilities: https://raw.githubusercontent.com/ce-net/ce-net-registry/main/registry/capabilities.json
+- All 7 1-Click Installable GROUPS: https://raw.githubusercontent.com/ce-net/ce-net-registry/main/registry/groups.json
+- MCP Server Directory: https://raw.githubusercontent.com/ce-net/ce-net-registry/main/registry/mcp-servers.json
+
+## Core Systems (All Pure Blood 0.0.26, MIT Open Source)
+- `ce://market` — Universal backend for ALL markets (Software `.cell`, Compute, Hardware Engineering, Factories, Logistics, AI Skills & Prompts, Forkable Sub-Marketplaces)
+- `ce://compute-market` — Airbnb for Compute: zero-trust WASM sandboxed compute marketplace with multi-currency escrow (USD/EUR/SEK/KES)
+- `ce://trana` — Zero-upload distributed content, direct peer-filesystem sharing, threads, messaging, governance & trust core
+- `ce://ocean` — Unified peer-filesystem viewer & search aggregator on top of `ce://trana`
+- `ce://groups` — Kubernetes on Steroids: 1-click multi-host capability stacks, autoscaling & 5-boundary isolation
+- `ce://agent-mesh` — Tailscale for Agents: 5-hop Ed25519 attenuated capability overlay & instant cascading revocation
+- `ce://trust` & `ce://legal` — Public Trust Identity (`did:ce:<pub16>`), co-signed BLAKE3 work proofs, consent-gated company verification & legal doc vault
+- `ce://federate` & `ce://merge` — Permissionless community hosting, multi-seed mirrors & deterministic CRDT/Merkle-DAG conflict resolution
+
+## Contribute (Zero Org Membership Needed)
+Fork https://github.com/ce-net/ce-net-registry and submit a PR to `registry/capabilities.json` or `registry/groups.json`.

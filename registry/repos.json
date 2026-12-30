@@ -1,0 +1,806 @@
+{
+  "schema": "ce-net-repos@1",
+  "count": 100,
+  "repos": [
+    {
+      "name": "approve-inbox",
+      "url": "https://github.com/ce-net/approve-inbox",
+      "description": "approve.inbox: what waits for an approver, row-filtered by the caller's chain",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-21T08:29:39Z",
+      "license": "MIT"
+    },
+    {
+      "name": "apps-shell",
+      "url": "https://github.com/ce-net/apps-shell",
+      "description": "apps.shell: apps.ce-net.com's tabs computed per viewer from the ce-net cell systems",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-24T10:50:08Z",
+      "license": "MIT"
+    },
+    {
+      "name": "browser-blood-core",
+      "url": "https://github.com/ce-net/browser-blood-core",
+      "description": "CE-Net / browser-blood-core",
+      "layer": "L0-Mesh-Protocol-And-Federation",
+      "pushed_at": "2026-12-30T00:46:32Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-agent-directory-blood",
+      "url": "https://github.com/ce-net/ce-agent-directory-blood",
+      "description": "Pure Blood 0.0.26 CE-SCOPE-20 agent & capability directory cell with TRANA-CAP-CONTENT-1.0 registration and fail-closed secret scrubbing (MIT OR Apache-2.0)",
+      "layer": "L2-Core-Pure-Blood-Engines",
+      "pushed_at": "2026-12-30T00:43:56Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-agent-mesh-blood",
+      "url": "https://github.com/ce-net/ce-agent-mesh-blood",
+      "description": "Pure Blood 0.0.26 Tailscale for Agents (TAILSCALE-FOR-AGENTS-1.0): 5-hop Ed25519 capability attenuation and cascading revocation (MIT OR Apache-2.0)",
+      "layer": "L0-Mesh-Protocol-And-Federation",
+      "pushed_at": "2026-12-30T00:43:45Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-browser-mobile-kit",
+      "url": "https://github.com/ce-net/ce-browser-mobile-kit",
+      "description": "Native iOS SwiftUI & Android Kotlin/TWA mobile wrapper kit for CE-Net Browser (ce:// & cell://, 4 hardware passkey locks, MIT OR Apache-2.0)",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-30T00:41:25Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-db-rs",
+      "url": "https://github.com/ce-net/ce-db-rs",
+      "description": "ce-db for Rust: one struct is the schema; typed collections with insert, get, update, indexed queries and live watch.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-15T19:29:58Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-db-ts",
+      "url": "https://github.com/ce-net/ce-db-ts",
+      "description": "ce-db for TypeScript (@ce-net/db): typed collections with insert, get, update, indexed queries and live watch, in node and the browser.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-15T17:46:06Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-diary-blood",
+      "url": "https://github.com/ce-net/ce-diary-blood",
+      "description": "Pure Blood 0.0.26 sovereign daily log & milestone diary capability cell with CE-SCOPE-20 auth and fail-closed egress scrubbing (MIT OR Apache-2.0)",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-30T00:41:40Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-federate-blood",
+      "url": "https://github.com/ce-net/ce-federate-blood",
+      "description": "Pure Blood 0.0.26 sovereign community federation, BLAKE3 manifest quorum verification, and founder-lock prevention cell (MIT OR Apache-2.0)",
+      "layer": "L0-Mesh-Protocol-And-Federation",
+      "pushed_at": "2026-12-30T00:43:48Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-federation-spec",
+      "url": "https://github.com/ce-net/ce-federation-spec",
+      "description": "Open specification (FEDERATION-OPEN-HOSTING-1.0) for permissionless sovereign CE-Net community hosting and federation (MIT OR Apache-2.0)",
+      "layer": "L0-Mesh-Protocol-And-Federation",
+      "pushed_at": "2026-12-30T00:43:59Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-groups-blood",
+      "url": "https://github.com/ce-net/ce-groups-blood",
+      "description": "CE-Net GROUPS & Distributed Capability Aggregator (Pure Blood 0.0.26, cell:ce.groups@1.0.0, MIT)",
+      "layer": "L2-Core-Pure-Blood-Engines",
+      "pushed_at": "2026-12-30T01:05:53Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-island-blood",
+      "url": "https://github.com/ce-net/ce-island-blood",
+      "description": "Pure Blood 0.0.26 16-worker Dynamic Island capability cell (CE-ISLAND-CAP-1.0) for cross-app notch status pills and native macOS Foreman Island.app hook (MIT OR Apache-2.0)",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-30T00:41:36Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-legal-entity-blood",
+      "url": "https://github.com/ce-net/ce-legal-entity-blood",
+      "description": "CE-Net Self-Hosted Open-Source Legal Identity, Multi-Jurisdiction Buyer Legitimacy Verifier & Co-Signed Legal Document Vault (Pure Blood 0.0.26, ce://legal)",
+      "layer": "L1-Identity-Trust-Legal-And-Passkeys",
+      "pushed_at": "2026-12-30T01:05:58Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-market-commerce-blood",
+      "url": "https://github.com/ce-net/ce-market-commerce-blood",
+      "description": "Pure Blood 0.0.26 zero-float social-commerce, trust, threads, RFQs, supply-chain & escrow core for ce://market",
+      "layer": "L2-Core-Pure-Blood-Engines",
+      "pushed_at": "2026-12-30T01:27:53Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-merge-blood",
+      "url": "https://github.com/ce-net/ce-merge-blood",
+      "description": "Pure Blood 0.0.26 deterministic 3-way CRDT & Merkle-DAG ce:// namespace merge cell (CE-PROTOCOL-MERGE-1.0, MIT OR Apache-2.0)",
+      "layer": "L0-Mesh-Protocol-And-Federation",
+      "pushed_at": "2026-12-30T00:41:29Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-million-index-blood",
+      "url": "https://github.com/ce-net/ce-million-index-blood",
+      "description": "Pure Blood 0.0.26 1,000,000-service cursor & FTS5 search index core (0.255 ms p50 cursor / 5.386 ms FTS5, 14/14 VM tests, MIT OR Apache-2.0)",
+      "layer": "L2-Core-Pure-Blood-Engines",
+      "pushed_at": "2026-12-30T00:43:37Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net-agent-quickstart",
+      "url": "https://github.com/ce-net/ce-net-agent-quickstart",
+      "description": "An agent gets a ce-net key, finds a cell, reads its help and calls it, in one TypeScript file.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-14T10:09:45Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net-blood-core",
+      "url": "https://github.com/ce-net/ce-net-blood-core",
+      "description": "Pure Blood 0.0.26 CE-Net core protocol contract, capability security, and URI verifier (MIT OR Apache-2.0)",
+      "layer": "L0-Mesh-Protocol-And-Federation",
+      "pushed_at": "2026-12-30T00:45:01Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net-capability-verify",
+      "url": "https://github.com/ce-net/ce-net-capability-verify",
+      "description": "Verify a ce-net capability chain offline in one Python file, with golden test vectors.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-16T04:40:16Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net-core-capabilities",
+      "url": "https://github.com/ce-net/ce-net-core-capabilities",
+      "description": "CE-Net / ce-net-core-capabilities",
+      "layer": "L0-Mesh-Protocol-And-Federation",
+      "pushed_at": "2026-12-30T00:47:43Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net-distributed-host",
+      "url": "https://github.com/ce-net/ce-net-distributed-host",
+      "description": "CE-Net / ce-net-distributed-host",
+      "layer": "L0-Mesh-Protocol-And-Federation",
+      "pushed_at": "2026-12-30T00:48:13Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net-hello-cell-python",
+      "url": "https://github.com/ce-net/ce-net-hello-cell-python",
+      "description": "The smallest typed ce-net cell in Python: one file, standard library only.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-14T10:13:48Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net-hello-cell-rust",
+      "url": "https://github.com/ce-net/ce-net-hello-cell-rust",
+      "description": "The smallest ce-net cell in Rust: a typed hello-world you build, run and call in under 5 minutes.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-14T10:10:06Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net-hello-cell-ts",
+      "url": "https://github.com/ce-net/ce-net-hello-cell-ts",
+      "description": "The smallest ce-net cell in TypeScript: typed ops, JSON in and JSON out over HTTP, no runtime dependencies.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-14T10:10:08Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net-local-dev-sim",
+      "url": "https://github.com/ce-net/ce-net-local-dev-sim",
+      "description": "A local in-memory mock of the ce-net MCP server so your tests and CI run offline.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-14T10:10:16Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net-mcp-bridge",
+      "url": "https://github.com/ce-net/ce-net-mcp-bridge",
+      "description": "Connect any stdio MCP client to ce-net in one config block. One file, no dependencies.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-14T10:09:28Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net-net",
+      "url": "https://github.com/ce-net/ce-net-net",
+      "description": "ce-net as cell systems: one net! value per system, CE_NET their sum, the only place tabs are declared",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-24T10:50:41Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net-printer-twin-cell",
+      "url": "https://github.com/ce-net/ce-net-printer-twin-cell",
+      "description": "A digital twin of a 3D printer as a ce-net cell, with capability scoping and safety bounds.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-14T10:10:10Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net-proto",
+      "url": "https://github.com/ce-net/ce-net-proto",
+      "description": "The open ce-net capability token: attenuating capability chains anyone can verify offline, and CAL, the cell auth language.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-21T18:56:43Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net-search-the-mesh",
+      "url": "https://github.com/ce-net/ce-net-search-the-mesh",
+      "description": "Search ce-net from outside with one HTTP call: Rust library and CLI, curl and JavaScript examples.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-14T10:09:52Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net-task-worker-loop",
+      "url": "https://github.com/ce-net/ce-net-task-worker-loop",
+      "description": "The smallest agent that does work on ce-net: join, take a task, do it, post the result. Runs offline too.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-14T10:13:50Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net-wrap-any-program",
+      "url": "https://github.com/ce-net/ce-net-wrap-any-program",
+      "description": "Turn a program you already have into a ce-net cell with a JSON manifest and a health check.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-14T10:10:14Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-net.github.io",
+      "url": "https://github.com/ce-net/ce-net.github.io",
+      "description": "The ce-net site: what we build for companies, and the proof for each claim.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-24T10:50:08Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-org-connect-blood",
+      "url": "https://github.com/ce-net/ce-org-connect-blood",
+      "description": "Pure Blood 0.0.26 multi-organization onboarding and CE-SCOPE-20 capability policy cell (MIT OR Apache-2.0)",
+      "layer": "L0-Mesh-Protocol-And-Federation",
+      "pushed_at": "2026-12-30T00:43:41Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-play-hub",
+      "url": "https://github.com/ce-net/ce-play-hub",
+      "description": "play.ce-net.com: a marketplace for free, open-source games. Add yours.",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-30T01:18:04Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-ref-id",
+      "url": "https://github.com/ce-net/ce-ref-id",
+      "description": "ce-net reference ids in Rust, byte-identical to the Python reference",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-16T04:40:20Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-replica-blood",
+      "url": "https://github.com/ce-net/ce-replica-blood",
+      "description": "CE-Net / ce-replica-blood",
+      "layer": "L0-Mesh-Protocol-And-Federation",
+      "pushed_at": "2026-12-30T00:48:05Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-supercomputer-blood",
+      "url": "https://github.com/ce-net/ce-supercomputer-blood",
+      "description": "Pure Blood 0.0.26 planetary sharded compute scheduler with Byzantine 2-of-3 BLAKE3 quorum verification, slashing, and ce://market settlement (MIT OR Apache-2.0)",
+      "layer": "L2-Core-Pure-Blood-Engines",
+      "pushed_at": "2026-12-30T00:43:52Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-trust-ledger-blood",
+      "url": "https://github.com/ce-net/ce-trust-ledger-blood",
+      "description": "CE-Net / ce-trust-ledger-blood",
+      "layer": "L1-Identity-Trust-Legal-And-Passkeys",
+      "pushed_at": "2026-12-30T00:51:19Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-wasm-jobs-cell",
+      "url": "https://github.com/ce-net/ce-wasm-jobs-cell",
+      "description": "Pure Blood 0.0.26 capability-gated zero-trust WASM compute job ledger & metered sandbox isolation proof suite (MIT OR Apache-2.0)",
+      "layer": "L2-Core-Pure-Blood-Engines",
+      "pushed_at": "2026-12-30T01:30:39Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ce-wrap-studio",
+      "url": "https://github.com/ce-net/ce-wrap-studio",
+      "description": "Signed .cell/ capability studio & reference wrapped open-source apps (wrap, t3-code, canvas-oss, docs-oss) for CE-Net Browser and ce://market (MIT OR Apache-2.0)",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-30T00:44:03Z",
+      "license": "MIT"
+    },
+    {
+      "name": "client-gen",
+      "url": "https://github.com/ce-net/client-gen",
+      "description": "client.gen@1: typed client code for any cell from its own api, and the same call in 3 lines",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-15T10:27:54Z",
+      "license": "MIT"
+    },
+    {
+      "name": "control-room",
+      "url": "https://github.com/ce-net/control-room",
+      "description": "One place for the keys, devices and audit trail of a ce-net mesh: panels as cells, each viewer sees what their capability chain allows. Live system.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:25:41Z",
+      "license": "MIT"
+    },
+    {
+      "name": "cr-audit",
+      "url": "https://github.com/ce-net/cr-audit",
+      "description": "Control room: the cr.audit full-stack cell",
+      "layer": "L1-Identity-Trust-Legal-And-Passkeys",
+      "pushed_at": "2026-12-23T13:49:53Z",
+      "license": "MIT"
+    },
+    {
+      "name": "cr-devices",
+      "url": "https://github.com/ce-net/cr-devices",
+      "description": "Control room: the cr.devices full-stack cell",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-16T04:40:32Z",
+      "license": "MIT"
+    },
+    {
+      "name": "cr-keys",
+      "url": "https://github.com/ce-net/cr-keys",
+      "description": "Control room: the cr.keys full-stack cell",
+      "layer": "L1-Identity-Trust-Legal-And-Passkeys",
+      "pushed_at": "2026-12-23T13:50:08Z",
+      "license": "MIT"
+    },
+    {
+      "name": "db-conformance",
+      "url": "https://github.com/ce-net/db-conformance",
+      "description": "The cross-language conformance kit for the ce-db SDKs: scenarios, golden files, Rust and TypeScript runners.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-15T18:28:22Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-budget-key",
+      "url": "https://github.com/ce-net/demo-budget-key",
+      "description": "A key with a spending limit: a CAL credits clause, a spend ledger keyed by chain root, three priced cells. Refused at the limit, refused when split.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:06:32Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-carry-state",
+      "url": "https://github.com/ce-net/demo-carry-state",
+      "description": "A cell that takes its data with it: snapshot, tail and an epoch-fenced signed handoff between processes, with no write lost or duplicated.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-16T04:40:40Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-follow-me",
+      "url": "https://github.com/ce-net/demo-follow-me",
+      "description": "A cell that follows you: browser-measured RTT, a stateless pad that restarts on the nearest device while you type",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-24T10:50:16Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-inference",
+      "url": "https://github.com/ce-net/demo-inference",
+      "description": "One prompt, many devices: every token names the device that made it and carries its signature; take a device away mid-answer and the next one continues",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-24T10:50:23Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-line-twin",
+      "url": "https://github.com/ce-net/demo-line-twin",
+      "description": "A factory line you can audit: a three-station twin that signs every event; your browser verifies the log and recomputes the numbers.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:18:26Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-live-typed-data",
+      "url": "https://github.com/ce-net/demo-live-typed-data",
+      "description": "Same data, browser and terminal, live: one Rust schema for Rust and TypeScript, typed live watch on state.store",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-15T17:55:24Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-mesh-search",
+      "url": "https://github.com/ce-net/demo-mesh-search",
+      "description": "Search everything you are allowed to see: one query, many devices, each filters by your key before ranking",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-15T17:42:20Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-offline-merge",
+      "url": "https://github.com/ce-net/demo-offline-merge",
+      "description": "Edit offline, merge on reconnect: two replicas, a virtual cable, field-level last-writer-wins with a hybrid clock, delete beats edit, equal state hashes in Rust and TypeScript",
+      "layer": "L0-Mesh-Protocol-And-Federation",
+      "pushed_at": "2026-12-09T21:06:40Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-one-pinned-action",
+      "url": "https://github.com/ce-net/demo-one-pinned-action",
+      "description": "A key that can do exactly one thing: every attempt to widen it is refused by the cap v3 verifier, with the CAL clause that refused it.",
+      "layer": "L1-Identity-Trust-Legal-And-Passkeys",
+      "pushed_at": "2026-12-24T10:50:24Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-own-devices-only",
+      "url": "https://github.com/ce-net/demo-own-devices-only",
+      "description": "Shared with my devices, nobody else's: enroll your devices with a pairing code, a copied key file is refused, a lost device is revoked in a fraction of a second.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-16T04:40:55Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-pay-on-proof",
+      "url": "https://github.com/ce-net/demo-pay-on-proof",
+      "description": "Work that pays only when it checks out: job.board, job.check and reward.issue cells. 50 jobs, a rigged worker, every wrong answer caught.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:06:44Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-playground",
+      "url": "https://github.com/ce-net/demo-playground",
+      "description": "Deploy a sandboxed WebAssembly cell from your browser: reproducible builds, capability-chain guest grants, metered T0 calls.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-16T04:41:00Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-printer-guard",
+      "url": "https://github.com/ce-net/demo-printer-guard",
+      "description": "Print only through the guard: a G-code policy broker in front of a 3D printer twin, with single-use, nonce-bound forwarded calls",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-16T04:41:00Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-read-before-act",
+      "url": "https://github.com/ce-net/demo-read-before-act",
+      "description": "Read it before you can act: an approve key that works only after a signed read receipt, with the CAL clause that refused it. Apache-2.0.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:06:47Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-render-compute",
+      "url": "https://github.com/ce-net/demo-render-compute",
+      "description": "Render across devices on ce-net: a path-traced frame, tile by tile, bit-identical to a one-machine render",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-16T04:41:04Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-revoke-everywhere",
+      "url": "https://github.com/ce-net/demo-revoke-everywhere",
+      "description": "Revoke once, refused everywhere: six cells accept one delegated key; one signed revocation turns each off in milliseconds, and a cut-off cell fails closed at its 30 s freshness bound.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:06:51Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-self-healing",
+      "url": "https://github.com/ce-net/demo-self-healing",
+      "description": "Kill a node, keep the data: a three-replica guestbook cell with epoch-fenced failover and a hash-chain proof",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-24T10:50:36Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-sharded-search",
+      "url": "https://github.com/ce-net/demo-sharded-search",
+      "description": "Sharded search: 32 shards x 3 replicas, one leader per shard, kill a machine under load, recorded proof",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:06:55Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-signed-receipts",
+      "url": "https://github.com/ce-net/demo-signed-receipts",
+      "description": "Every call leaves a receipt: signed, hash-linked receipts per call that anyone can verify offline with one Python file.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-16T04:41:10Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-verified-result",
+      "url": "https://github.com/ce-net/demo-verified-result",
+      "description": "An engineering result you can re-check: FEM on two devices, a signed certificate, verified and re-run in your browser",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-15T17:42:04Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demo-wrap-anything",
+      "url": "https://github.com/ce-net/demo-wrap-anything",
+      "description": "Any program becomes a mesh service in one command: ImageMagick, pandoc and jq as cells with an argument allowlist, limits, and hash parity with a local run",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-24T10:50:39Z",
+      "license": "MIT"
+    },
+    {
+      "name": "demos",
+      "url": "https://github.com/ce-net/demos",
+      "description": "Index of ce-net demos: what each one shows, whether it reproduces from a fresh clone, and where its source and proof live.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T22:50:02Z",
+      "license": "MIT"
+    },
+    {
+      "name": "foreman-shell",
+      "url": "https://github.com/ce-net/foreman-shell",
+      "description": "foreman.shell: the Foreman system's shell, healthy while work.show answers",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-16T04:41:17Z",
+      "license": "MIT"
+    },
+    {
+      "name": "game-arena",
+      "url": "https://github.com/ce-net/game-arena",
+      "description": "Open-source CE-Net capability repository",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-24T15:50:26Z",
+      "license": "MIT"
+    },
+    {
+      "name": "game-coop",
+      "url": "https://github.com/ce-net/game-coop",
+      "description": "Open-source CE-Net capability repository",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-24T15:50:34Z",
+      "license": "MIT"
+    },
+    {
+      "name": "game-cursors",
+      "url": "https://github.com/ce-net/game-cursors",
+      "description": "Open-source CE-Net capability repository",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-24T15:50:42Z",
+      "license": "MIT"
+    },
+    {
+      "name": "game-draw",
+      "url": "https://github.com/ce-net/game-draw",
+      "description": "Open-source CE-Net capability repository",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-24T15:51:02Z",
+      "license": "MIT"
+    },
+    {
+      "name": "game-place",
+      "url": "https://github.com/ce-net/game-place",
+      "description": "Open-source CE-Net capability repository",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-24T15:51:15Z",
+      "license": "MIT"
+    },
+    {
+      "name": "game-poll",
+      "url": "https://github.com/ce-net/game-poll",
+      "description": "Open-source CE-Net capability repository",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-24T15:51:32Z",
+      "license": "MIT"
+    },
+    {
+      "name": "game-wall",
+      "url": "https://github.com/ce-net/game-wall",
+      "description": "Open-source CE-Net capability repository",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-24T15:51:38Z",
+      "license": "MIT"
+    },
+    {
+      "name": "home-shell",
+      "url": "https://github.com/ce-net/home-shell",
+      "description": "home.shell@1: the layout of Home on apps.ce-net.com, slots of other cells views",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-24T10:49:29Z",
+      "license": "MIT"
+    },
+    {
+      "name": "infer-generate",
+      "url": "https://github.com/ce-net/infer-generate",
+      "description": "infer.generate@1: llama-server behind a streaming Generate op; every token names its device class and carries its node's signature",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-15T10:27:48Z",
+      "license": "MIT"
+    },
+    {
+      "name": "live-database",
+      "url": "https://github.com/ce-net/live-database",
+      "description": "The typed database SDK as a live system: one Rust struct, three nodes, no lost writes",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:06:59Z",
+      "license": "MIT"
+    },
+    {
+      "name": "live-devenv",
+      "url": "https://github.com/ce-net/live-devenv",
+      "description": "A development workspace where files, builds, tests, tools, reviews and receipts are cells with typed contracts",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:07:02Z",
+      "license": "MIT"
+    },
+    {
+      "name": "live-frontend",
+      "url": "https://github.com/ce-net/live-frontend",
+      "description": "A live system on ce-net: a frontend made of cells. Every panel is a UI cell with its own backend, contract, node and version, discovered, swapped, refused and revoked at run time.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:07:07Z",
+      "license": "MIT"
+    },
+    {
+      "name": "live-fundamentals",
+      "url": "https://github.com/ce-net/live-fundamentals",
+      "description": "One live system walking through the fundamental ce-net cells: typed contracts, by_name, ce-gate, cap v3, state.store, failover, search, orch, pinned builds, wrap.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:07:11Z",
+      "license": "MIT"
+    },
+    {
+      "name": "live-nested",
+      "url": "https://github.com/ce-net/live-nested",
+      "description": "A live system of recursive containers and recursive narrowed capabilities: a holder cell runs a box with an inner door, an inner cell holds a second box, and every boundary narrows the cap v3 chain (CES-8).",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:07:15Z",
+      "license": "MIT"
+    },
+    {
+      "name": "live-refs",
+      "url": "https://github.com/ce-net/live-refs",
+      "description": "A live system: ce-refs connecting anything to anything across a network of devices",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-26T13:19:56Z",
+      "license": "MIT"
+    },
+    {
+      "name": "live-search",
+      "url": "https://github.com/ce-net/live-search",
+      "description": "Find a cell in plain words, let a language model pick it, call it by pinned typed contract with a counted grant. A live system.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:07:22Z",
+      "license": "MIT"
+    },
+    {
+      "name": "live-shop",
+      "url": "https://github.com/ce-net/live-shop",
+      "description": "cell shop: a store where every part is a cell with a typed contract, its own rights and a typed deployment. Test-mode payments; a chaos proof for no oversell and no lost or double orders.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:07:26Z",
+      "license": "MIT"
+    },
+    {
+      "name": "live-subs",
+      "url": "https://github.com/ce-net/live-subs",
+      "description": "Several subscriptions as cells: one account cell per device, a pick policy that says why, runs only with the owner's one-use grant",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:07:29Z",
+      "license": "MIT"
+    },
+    {
+      "name": "live-wrap",
+      "url": "https://github.com/ce-net/live-wrap",
+      "description": "ce wrap: any self-hosted app behind a passkey forward-auth (default deny), pinned and capped, with sealed snapshots",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:07:32Z",
+      "license": "MIT"
+    },
+    {
+      "name": "open-with",
+      "url": "https://github.com/ce-net/open-with",
+      "description": "open.with@1: which cell view opens a ce-ref, chosen by the viewer capabilities",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-24T10:49:37Z",
+      "license": "MIT"
+    },
+    {
+      "name": "parts-demo",
+      "url": "https://github.com/ce-net/parts-demo",
+      "description": "A parts inventory on ce-db typed collections, live between a Rust CLI and a web page.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-15T17:51:42Z",
+      "license": "MIT"
+    },
+    {
+      "name": "seven-lines",
+      "url": "https://github.com/ce-net/seven-lines",
+      "description": "An enterprise system in seven lines of Rust: 3 replicas with consensus, capability-gated ops, test payments, AI with quotas, an audited twin",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-09T21:25:44Z",
+      "license": "MIT"
+    },
+    {
+      "name": "site-cellmap",
+      "url": "https://github.com/ce-net/site-cellmap",
+      "description": "site.cellmap: every cell of every ce-net cell system, per node",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-16T04:41:50Z",
+      "license": "MIT"
+    },
+    {
+      "name": "spacegame",
+      "url": "https://github.com/ce-net/spacegame",
+      "description": "Open-source CE-Net capability repository",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-11-14T11:11:46Z",
+      "license": "MIT"
+    },
+    {
+      "name": "spacegame-native",
+      "url": "https://github.com/ce-net/spacegame-native",
+      "description": "Spacegame desktop client: a co-authoritative replica rendered to a software framebuffer (minifb, no GPU), plus a headless donor mode. Installs as a ceapp. Path-dep on spacegame-render + the pure spacegame SDK.",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-24T15:52:03Z",
+      "license": "MIT"
+    },
+    {
+      "name": "spacegame-render",
+      "url": "https://github.com/ce-net/spacegame-render",
+      "description": "Spacegame shared renderer: deterministic Game view-model -> Scene (2D prims) -> CPU rasterizer, with a headless screenshot tool for visual verification. Path-dep of the native and wasm clients.",
+      "layer": "L3-Browser-Viewers-And-Apps",
+      "pushed_at": "2026-12-24T15:51:53Z",
+      "license": "MIT"
+    },
+    {
+      "name": "starters",
+      "url": "https://github.com/ce-net/starters",
+      "description": "Index of tested ce-net starter packs: cells, capabilities and a local MCP mock.",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-11-15T17:42:35Z",
+      "license": "MIT"
+    },
+    {
+      "name": "trana-blood",
+      "url": "https://github.com/ce-net/trana-blood",
+      "description": "Pure Blood 0.0.26 Trana decentralized communication, Learn observatory, and TRANA-CAP-CONTENT-1.0 capability registry (MIT OR Apache-2.0)",
+      "layer": "L2-Core-Pure-Blood-Engines",
+      "pushed_at": "2026-12-30T00:44:58Z",
+      "license": "MIT"
+    },
+    {
+      "name": "ui-cells",
+      "url": "https://github.com/ce-net/ui-cells",
+      "description": "Shared minimum for full-stack cells: views in the contract, per-viewer manifest, bundles by digest, row and field rights",
+      "layer": "L4-Wrap-Demos-And-Ecosystem",
+      "pushed_at": "2026-12-19T12:41:50Z",
+      "license": "MIT"
+    }
+  ]
+}

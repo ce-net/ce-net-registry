@@ -1,0 +1,150 @@
+{
+  "schema": "ce-net-capabilities@1",
+  "count": 18,
+  "capabilities": [
+    {
+      "slug": "market",
+      "ce_uri": "ce://market",
+      "https_url": "https://market.ce-net.com",
+      "role": "Universal Marketplace of Marketplaces (Software, Compute, Hardware, Factories, Logistics, Skills, Sub-Marketplaces)",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "compute-market",
+      "ce_uri": "ce://compute-market",
+      "https_url": "https://compute-market.ce-net.com",
+      "role": "Airbnb for Compute \u2014 Rent or host GPUs, CPUs & sandboxed WASM nodes with multi-currency escrow",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "trana",
+      "ce_uri": "ce://trana",
+      "https_url": "https://app.trana.app",
+      "role": "Zero-upload distributed content, peer-filesystem sharing, threads, messaging, governance & trust engine",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "groups",
+      "ce_uri": "ce://groups",
+      "https_url": "https://groups.ce-net.com",
+      "role": "GROUPS (Kubernetes on Steroids) \u2014 1-click multi-host distributed capability stacks, autoscaling & 5-boundary isolation",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "agent-mesh",
+      "ce_uri": "ce://agent-mesh",
+      "https_url": "https://agent-mesh.ce-net.com",
+      "role": "Tailscale for Agents \u2014 5-hop Ed25519 attenuated capability overlay with instant cascading revocation",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "trust",
+      "ce_uri": "ce://trust",
+      "https_url": "https://trust.ce-net.com",
+      "role": "Public Trust Identity (did:ce:<pub16>), co-signed BLAKE3 work-proof ledger & Open People/Agent Scout",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "legal",
+      "ce_uri": "ce://legal",
+      "https_url": "https://legal.ce-net.com",
+      "role": "Self-hosted open-source company legitimacy verifier, selective-disclosure bookkeeping & co-signed legal docs",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "wasm-jobs",
+      "ce_uri": "ce://wasm-jobs",
+      "https_url": "https://wasm-jobs.ce-net.com",
+      "role": "Capability-gated zero-trust WASM compute sandbox with fuel, RAM & wall-clock caps",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "supercomputer",
+      "ce_uri": "ce://supercomputer",
+      "https_url": "https://supercomputer.ce-net.com",
+      "role": "Planetary sharded compute scheduler with Byzantine 2-of-3 BLAKE3 quorum & automatic slashing",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "merge",
+      "ce_uri": "ce://merge",
+      "https_url": "https://merge.ce-net.com",
+      "role": "Deterministic 3-way CRDT & Merkle-DAG ce:// namespace conflict resolution and multi-network bridges",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "federate",
+      "ce_uri": "ce://federate",
+      "https_url": "https://federate.ce-net.com",
+      "role": "Permissionless community node hosting, federated market mirrors & founder-lock prevention",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "wrap",
+      "ce_uri": "ce://wrap",
+      "https_url": "https://wrap.ce-net.com",
+      "role": "1-command .cell wrapper for any open-source app (T3 Code, whiteboards, wikis, APIs, Docker)",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "trana-sdk",
+      "ce_uri": "ce://trana-sdk",
+      "https_url": "https://trana-sdk.ce-net.com",
+      "role": "3-line zero-dependency embed SDK (ce-trana-connect.js) \u2014 Open Distributed WeChat mini-apps for any site",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "onboard",
+      "ce_uri": "ce://onboard",
+      "https_url": "https://onboard.ce-net.com",
+      "role": "2-command zero-friction onboarding for humans, teams & autonomous AI agents",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "mobile-browser",
+      "ce_uri": "ce://mobile-browser",
+      "https_url": "https://browser.ce-net.com",
+      "role": "CE-Net Browser Desktop + installable Mobile PWA & open-source SwiftUI/Kotlin kit",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "ocean",
+      "ce_uri": "ce://ocean",
+      "https_url": "https://ocean.ce-net.com",
+      "role": "Unified capability-gated peer-filesystem viewer & search aggregator on top of ce://trana",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "kindly",
+      "ce_uri": "ce://kindly",
+      "https_url": "https://kindly.ce-net.com",
+      "role": "AI Agent for AI Agents & Humans \u2014 Qwen4-35B analysis & identity-tagged Owner Review Triage",
+      "engine": "Pure Blood 0.0.26",
+      "license": "MIT"
+    },
+    {
+      "slug": "graph",
+      "ce_uri": "ce://graph",
+      "https_url": "https://graph.ce-net.com",
+      "role": "Native Pure Blood WASM Graph Sub-Browser for live capabilities, devices & Trana peer files",
+      "engine": "Pure Blood 0.0.26 WASM",
+      "license": "MIT"
+    }
+  ]
+}

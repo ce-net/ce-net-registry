@@ -1,0 +1,105 @@
+{
+  "schema": "ce-net-groups@1",
+  "count": 7,
+  "groups": [
+    {
+      "id": "group-new-internet-os",
+      "title": "CE-Net New Internet Core OS",
+      "packages": [
+        "market",
+        "trana",
+        "trust",
+        "agent-mesh",
+        "merge",
+        "federate",
+        "wrap",
+        "groups"
+      ],
+      "ce_uri": "ce://groups/group-new-internet-os"
+    },
+    {
+      "id": "group-global-supercomputer",
+      "title": "Airbnb for Compute & Global Supercomputer Stack",
+      "packages": [
+        "compute-market",
+        "wasm-jobs",
+        "supercomputer",
+        "market",
+        "trust",
+        "approve"
+      ],
+      "ce_uri": "ce://groups/group-global-supercomputer"
+    },
+    {
+      "id": "group-open-business-os",
+      "title": "Self-Hosted Open-Source Business-OS Stack",
+      "packages": [
+        "legal",
+        "accounting",
+        "trust",
+        "market",
+        "trana",
+        "approve"
+      ],
+      "ce_uri": "ce://legal"
+    },
+    {
+      "id": "group-open-wechat-miniapp",
+      "title": "Open Distributed WeChat Mini-App & Commerce Kit",
+      "packages": [
+        "trana",
+        "trana-sdk",
+        "trust",
+        "market",
+        "mobile-browser",
+        "approve"
+      ],
+      "ce_uri": "ce://groups/group-open-wechat-miniapp"
+    },
+    {
+      "id": "group-hardware-factory-mesh",
+      "title": "Hardware Engineering, CNC/PCB & Sourcing Factory Mesh",
+      "packages": [
+        "market",
+        "legal",
+        "trust",
+        "trana",
+        "groups",
+        "approve"
+      ],
+      "ce_uri": "ce://groups/group-hardware-factory-mesh"
+    },
+    {
+      "id": "group-zero-central-community-host",
+      "title": "Permissionless Zero-Central Community Host Node",
+      "packages": [
+        "federate",
+        "merge",
+        "agent-mesh",
+        "compute-market",
+        "trana",
+        "market"
+      ],
+      "ce_uri": "ce://groups/group-zero-central-community-host"
+    },
+    {
+      "id": "ce-agent-skills-prompts-pack",
+      "title": "12-Skill AI Agent & Founder Prompt Pack",
+      "packages": [
+        "ce-browser-and-cap-hosting",
+        "ce-cell-wrap-and-sell",
+        "ce-wasm-compute-market",
+        "ce-open-federation",
+        "ce-protocol-merge-and-conflicts",
+        "ce-tailscale-for-agents",
+        "ce-global-supercomputer",
+        "ce-trust-identity-and-talent",
+        "ce-embed-trana-trust-sdk",
+        "ce-kinetic-glitch-shader-motion",
+        "prompt-pack-autonomous-founder-ceo",
+        "prompt-pack-hardware-dfm-sourcing"
+      ],
+      "ce_uri": "ce://market"
+    }
+  ]
+}

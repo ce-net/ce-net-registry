@@ -1,0 +1,24 @@
+{
+  "schema": "ce-net-aggregator-of-aggregators@1",
+  "name": "CE-Net Universal Open-Source Registry",
+  "tagline": "The Agentic-Native New Internet \u00b7 Airbnb for Compute \u00b7 Marketplace of Marketplaces \u00b7 Pure Blood 0.0.26 \u00b7 MIT Open Source",
+  "website": "https://ce-net.com",
+  "github_org": "https://github.com/ce-net",
+  "mcp_gateway": "https://ce-net.com/mcp",
+  "canonical_market": "ce://market",
+  "public_market_mirror": "https://market.ce-net.com",
+  "counts": {
+    "public_github_repos": 100,
+    "core_capabilities": 18,
+    "installable_groups": 7,
+    "mcp_gateways": 4
+  },
+  "indexes": {
+    "repos": "registry/repos.json",
+    "capabilities": "registry/capabilities.json",
+    "groups": "registry/groups.json",
+    "mcp_servers": "registry/mcp-servers.json",
+    "llms_txt": "llms.txt"
+  },
+  "how_to_contribute": "Anyone on earth (zero org membership required) can host a ce://<slug>@<pub16> capability and submit a 10-line PR to registry/capabilities.json or registry/groups.json."
+}
